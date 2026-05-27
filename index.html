@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memories With Lolo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">Lolo's Memories</a>
+      <nav aria-label="Main navigation">
+        <a href="#story">Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#letter">Letter</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Memory tribute hero">
+        <img
+          src="img/acb4be5c-7c8e-4ba2-99fa-bc1ec2773854.jpg"
+          alt="Family celebrating with lolo"
+          class="hero-image"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">A family tribute</p>
+          <h1>Memories With My Lolo</h1>
+          <p>
+            A quiet place for the photos, stories, meals, laughter, and little
+            moments that keep him close.
+          </p>
+          <a class="primary-link" href="#gallery">View the memories</a>
+        </div>
+      </section>
+
+      <section class="intro-section" id="story">
+        <div class="intro-copy">
+          <p class="section-kicker">For Lolo</p>
+          <h2>The love stays in ordinary days.</h2>
+          <p>
+            Some memories are big, but many of the most precious ones are simple:
+            sitting together, eating at the same table, visiting home, hearing
+            his voice, and knowing the family is complete when he is there.
+          </p>
+        </div>
+        <div class="memory-card">
+          <span>13</span>
+          <p>photos gathered into one keepsake</p>
+        </div>
+      </section>
+
+      <section class="timeline-section" aria-label="Memory highlights">
+        <article>
+          <span>01</span>
+          <h3>Home</h3>
+          <p>The place where conversations felt easy and every visit became part of the story.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Family</h3>
+          <p>The faces around him, the meals shared, and the comfort of being together.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Legacy</h3>
+          <p>The kindness, patience, and strength that continue through everyone he loved.</p>
+        </article>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <p class="section-kicker">Photo album</p>
+          <h2>Moments I Want To Remember</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div>
+          <p class="section-kicker">A small letter</p>
+          <h2>Dear Lolo,</h2>
+        </div>
+        <p>
+          Thank you for every memory that still feels warm. Thank you for the
+          meals we shared, the visits we will never forget, the stories that
+          made us smile, and the way your presence made home feel complete. We
+          love you so much, Lolo.
+        </p>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="closeLightbox" aria-label="Close photo">x</button>
+      <button class="lightbox-arrow prev" id="prevPhoto" aria-label="Previous photo">&lt;</button>
+      <figure>
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button class="lightbox-arrow next" id="nextPhoto" aria-label="Next photo">&gt;</button>
+    </div>
+
+    <footer>
+      <p>Made with love for Lolo.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
